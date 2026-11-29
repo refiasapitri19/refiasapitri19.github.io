@@ -1,0 +1,6 @@
+* text=auto eol=lf
+
+# Preserve the whitespace emitted by Next.js and bundled with the font licenses.
+/_next/** -whitespace linguist-generated
+/fonts/*-OFL.txt -whitespace
+/public/fonts/*-OFL.txt -whitespace
