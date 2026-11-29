@@ -38,12 +38,10 @@ export const content = {
       close: 'Tutup', language: 'View this page in English', theme: 'Ganti mode terang atau gelap',
       viewWork: 'Lihat pengalaman', download: 'Unduh CV', portfolio: 'Portofolio Teknik Kimia',
       viewPhotos: 'Lihat dokumentasi', viewCredential: 'Lihat sertifikat', readPaper: 'Baca publikasi',
-      email: 'Kirim email', back: 'Kembali ke atas', prev: 'Foto sebelumnya', next: 'Foto berikutnya',
+      back: 'Kembali ke atas', prev: 'Foto sebelumnya', next: 'Foto berikutnya',
     },
     hero: {
-      role: 'Lulusan Teknik Kimia',
-      pitch: 'Dari pengujian di laboratorium hingga evaluasi proses produksi.',
-      intro: 'Saya Refia, lulusan Universitas Lampung dengan pengalaman menguji kadar air gula, meneliti formulasi sabun, dan mengolah data eksperimen.',
+      intro: 'Saya lulusan Teknik Kimia Universitas Lampung. Saat kerja praktik di PG SGN Cinta Manis, saya menguji kadar air gula dan mengevaluasi proses pengeringan. Penelitian tugas akhir saya berfokus pada formulasi sabun dan kinetika saponifikasi.',
       location: 'Bandar Lampung, Indonesia',
       portrait: 'Refia Sapitri mengenakan blazer hitam',
       university: 'Universitas Lampung', degree: 'S1 Teknik Kimia · 2026', gpa: 'IPK 3,18 / 4,00',
@@ -54,7 +52,6 @@ export const content = {
       ],
     },
     about: {
-      label: 'Profil',
       title: 'Latar belakang dan minat',
       description: 'Saya tertarik pada proses produksi, R&D, dan pengendalian mutu. Dua pengalaman yang membentuk minat itu adalah kerja praktik di pabrik gula dan penelitian tugas akhir tentang saponifikasi.',
       body: 'Di pabrik, saya belajar menghubungkan data kadar air dengan kondisi operasi. Di laboratorium, saya membandingkan formula sabun dan menggunakan hasil pengujian untuk mengevaluasi mutu produk.',
@@ -63,9 +60,7 @@ export const content = {
       languages: 'Bahasa Indonesia aktif, bahasa Inggris baik, Mandarin dasar.',
     },
     work: {
-      label: 'Pengalaman & riset',
-      title: 'Dari pabrik hingga laboratorium',
-      description: 'Kerja praktik, tugas akhir, dan publikasi pengabdian masyarakat.',
+      title: 'Pengalaman dan riset',
       items: [
         {
           type: 'Kerja praktik', date: 'Jul–Agu 2023', title: 'Evaluasi Sugar Dryer & Cooler',
@@ -100,7 +95,6 @@ export const content = {
       },
     },
     skills: {
-      label: 'Keahlian',
       title: 'Keahlian teknis',
       items: [
         ['workflow', 'Simulasi & desain proses', 'Simulasi dasar dengan Aspen HYSYS dan pembuatan PFD serta P&ID dengan Microsoft Visio.'],
@@ -117,7 +111,6 @@ export const content = {
       ],
     },
     credentials: {
-      label: 'Sertifikat',
       title: 'Pelatihan & sertifikat',
       items: [
         ['Diklat Ahli K3 Umum', 'Miners Education · Batch 62', '2026'],
@@ -127,8 +120,7 @@ export const content = {
       ],
     },
     contact: {
-      label: 'Kontak',
-      title: 'Mari terhubung.',
+      title: 'Kontak',
       body: 'Saya terbuka untuk posisi awal karier di bidang produksi, R&D, QA/QC, laboratorium, K3, dan lingkungan. Saya bersedia ditempatkan di seluruh Indonesia.',
     },
   },
@@ -146,12 +138,10 @@ export const content = {
       close: 'Close', language: 'Lihat halaman ini dalam bahasa Indonesia', theme: 'Switch between light and dark mode',
       viewWork: 'Explore my experience', download: 'Download CV', portfolio: 'Chemical Engineering Portfolio',
       viewPhotos: 'View photos', viewCredential: 'View certificate', readPaper: 'Read the publication',
-      email: 'Send an email', back: 'Back to top', prev: 'Previous photo', next: 'Next photo',
+      back: 'Back to top', prev: 'Previous photo', next: 'Next photo',
     },
     hero: {
-      role: 'Chemical Engineering Graduate',
-      pitch: 'From lab testing to production process evaluation.',
-      intro: 'I’m Refia, a University of Lampung graduate with experience testing sugar moisture content, researching soap formulations, and analyzing experimental data.',
+      intro: 'I studied Chemical Engineering at the University of Lampung. During my placement at PG SGN Cinta Manis, I tested sugar moisture content and evaluated the drying process. My undergraduate research focused on soap formulation and saponification kinetics.',
       location: 'Bandar Lampung, Indonesia',
       portrait: 'Refia Sapitri wearing a black blazer',
       university: 'University of Lampung', degree: 'B.Eng. in Chemical Engineering · 2026', gpa: 'GPA 3.18 / 4.00',
@@ -162,7 +152,6 @@ export const content = {
       ],
     },
     about: {
-      label: 'About',
       title: 'Background and interests',
       description: 'I’m interested in production processes, R&D, and quality control. My placement at a sugar mill and my undergraduate research on saponification helped shape those interests.',
       body: 'At the mill, I learned to relate moisture data to operating conditions. In the lab, I compared soap formulations and used test results to evaluate product quality.',
@@ -171,9 +160,7 @@ export const content = {
       languages: 'Indonesian fluent, English proficient, basic Mandarin.',
     },
     work: {
-      label: 'Experience & research',
-      title: 'From the plant to the lab',
-      description: 'Industry placement, undergraduate research, and a community outreach publication.',
+      title: 'Experience and research',
       items: [
         {
           type: 'Industry placement', date: 'Jul–Aug 2023', title: 'Sugar Dryer & Cooler evaluation',
@@ -208,7 +195,6 @@ export const content = {
       },
     },
     skills: {
-      label: 'Skills',
       title: 'Technical skills',
       items: [
         ['workflow', 'Process simulation & design', 'Basic process simulation in Aspen HYSYS and PFD and P&ID drafting in Microsoft Visio.'],
@@ -225,7 +211,6 @@ export const content = {
       ],
     },
     credentials: {
-      label: 'Certificates',
       title: 'Training & certificates',
       items: [
         ['General Occupational Safety Training', 'Miners Education · Batch 62', '2026'],
@@ -235,8 +220,7 @@ export const content = {
       ],
     },
     contact: {
-      label: 'Contact',
-      title: 'Let’s connect.',
+      title: 'Contact',
       body: 'I’m open to entry-level roles in production, R&D, QA/QC, laboratory work, occupational safety, and environmental operations. I’m willing to relocate anywhere in Indonesia.',
     },
   },

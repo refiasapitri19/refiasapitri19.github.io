@@ -24,12 +24,10 @@ function MediaImage({ image, ...props }) {
   return <Image src={`/media/${image.file}`} width={image.width} height={image.height} alt={image.alt} {...props} />;
 }
 
-function SectionHeading({ label, title, description, id }) {
+function SectionHeading({ title, id }) {
   return (
     <header className="section-heading">
-      <p className="eyebrow">{label}</p>
       <h2 id={id}>{title}</h2>
-      {description && <p className="section-description">{description}</p>}
     </header>
   );
 }
@@ -39,9 +37,7 @@ function Hero({ hero, ui }) {
     <>
       <section className="shell hero" aria-labelledby="hero-title">
         <div className="hero-content">
-          <p className="eyebrow hero-role"><span className="role-dot" aria-hidden="true" />{hero.role}</p>
-          <h1 id="hero-title">Refia <span>Sapitri<span className="hero-period">.</span></span></h1>
-          <p className="hero-pitch">{hero.pitch}</p>
+          <h1 id="hero-title">Refia Sapitri</h1>
           <p className="hero-intro">{hero.intro}</p>
           <div className="actions">
             <a className="button button-primary" href="#work">{ui.viewWork} <ArrowDown size={18} aria-hidden="true" /></a>
@@ -50,7 +46,6 @@ function Hero({ hero, ui }) {
           <p className="hero-location"><MapPin size={16} aria-hidden="true" />{hero.location}</p>
         </div>
         <div className="portrait-panel">
-          <div className="portrait-grid" aria-hidden="true"><span /><span /><span /><span /></div>
           <figure className="portrait-card">
             <MediaImage image={{ ...portrait, alt: hero.portrait }} preload sizes="(max-width: 620px) 85vw, 380px" />
             <figcaption>
@@ -81,14 +76,14 @@ function About({ about, hero }) {
   return (
     <section className="shell section about-layout" id="about" aria-labelledby="about-title">
       <div>
-        <SectionHeading id="about-title" label={about.label} title={about.title} />
+        <SectionHeading id="about-title" title={about.title} />
         <p className="about-lead">{about.description}</p>
         <p className="body-copy">{about.body}</p>
       </div>
       <div className="education-card">
         <div className="education-header">
           <span className="section-icon"><GraduationCap size={22} strokeWidth={1.6} aria-hidden="true" /></span>
-          <span className="eyebrow">{about.education}</span>
+          <span className="detail-label">{about.education}</span>
         </div>
         <h3>{hero.university}</h3>
         <p className="education-degree">{hero.degree}</p>
@@ -108,7 +103,7 @@ function Work({ work, ui }) {
   return (
     <section className="section section-tinted" id="work" aria-labelledby="work-title">
       <div className="shell">
-        <SectionHeading id="work-title" label={work.label} title={work.title} description={work.description} />
+        <SectionHeading id="work-title" title={work.title} />
         <div className="work-grid">
           {work.items.map((item, index) => (
             <article className="work-card" key={item.title}>
@@ -117,7 +112,7 @@ function Work({ work, ui }) {
                 <span className="work-type">{item.type}</span>
               </div>
               <div className="work-copy">
-                <p className="work-date mono">{item.date}</p>
+                <p className="detail-label">{item.date}</p>
                 <h3>{item.title}</h3>
                 <p className="work-organization">{item.organization}</p>
                 <p className="body-copy work-summary">{item.summary}</p>
@@ -132,7 +127,7 @@ function Work({ work, ui }) {
             <MediaImage image={publication.image} sizes="(max-width: 700px) 92vw, 380px" />
           </div>
           <div className="publication-copy">
-            <p className="eyebrow">{publication.type}</p>
+            <p className="detail-label">{publication.type}</p>
             <h3>{publication.title}</h3>
             <p className="body-copy">{publication.description}</p>
             <p className="publication-detail">{publication.detail}</p>
@@ -142,7 +137,7 @@ function Work({ work, ui }) {
           </div>
         </article>
         <article className="revision">
-          <p className="eyebrow">{publication.revisionLabel}</p>
+          <p className="detail-label">{publication.revisionLabel}</p>
           <div><h3 lang="en">{publication.revision}</h3><p>{publication.revisionDetail}</p></div>
         </article>
       </div>
@@ -154,7 +149,7 @@ function Skills({ skills }) {
   return (
     <section className="shell section skills-layout" id="skills" aria-labelledby="skills-title">
       <div>
-        <SectionHeading id="skills-title" label={skills.label} title={skills.title} />
+        <SectionHeading id="skills-title" title={skills.title} />
         <ul className="skills-list">
           {skills.items.map(([key, title, description]) => {
             const Icon = icons[key];
@@ -183,7 +178,7 @@ function Credentials({ credentials, ui }) {
   return (
     <section className="section section-tinted" id="credentials" aria-labelledby="credentials-title">
       <div className="shell">
-        <SectionHeading id="credentials-title" label={credentials.label} title={credentials.title} />
+        <SectionHeading id="credentials-title" title={credentials.title} />
         <div className="credential-grid">
           {credentials.items.map(([title, issuer, date], index) => {
             const image = certificateImage(index, title);
@@ -193,7 +188,7 @@ function Credentials({ credentials, ui }) {
                   <MediaImage image={image} sizes="(max-width: 630px) 88vw, (max-width: 950px) 40vw, 265px" />
                 </div>
                 <div className="credential-copy">
-                  <p className="credential-date mono">{date}</p>
+                  <p className="detail-label">{date}</p>
                   <h3>{title}</h3>
                   <p className="credential-issuer">{issuer}</p>
                   <Gallery images={[image]} ui={ui} title={title} label={ui.viewCredential} />
@@ -212,7 +207,7 @@ function Contact({ copy, ui }) {
     <section className="contact-section" id="contact" aria-labelledby="contact-title">
       <div className="shell contact-layout">
         <div>
-          <SectionHeading id="contact-title" label={copy.label} title={copy.title} />
+          <SectionHeading id="contact-title" title={copy.title} />
           <p>{copy.body}</p>
         </div>
         <div className="contact-links">
