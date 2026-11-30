@@ -7,10 +7,11 @@ export const contact = {
 const photos = {
   dryer: { file: 'sugar-dryer.webp', width: 1300, height: 975 },
   lab: { file: 'sugar-lab.webp', width: 750, height: 1000 },
+  gm: { file: 'internship-with-gm.webp', width: 1080, height: 810 },
   experiment: { file: 'soap-experiment.webp', width: 900, height: 1200 },
   weighing: { file: 'formulation-weighing.webp', width: 750, height: 1000 },
-  soap: { file: 'soap-samples.webp', width: 1000, height: 750 },
-  outreach: { file: 'eco-carbol.webp', width: 720, height: 540 },
+  standard: { file: 'sni-3532-2021.webp', width: 1072, height: 1516 },
+  outreach: { file: 'eco-carbol-workshop.webp', width: 1600, height: 902 },
 };
 
 const certificates = [
@@ -41,7 +42,7 @@ export const content = {
       back: 'Kembali ke atas', prev: 'Foto sebelumnya', next: 'Foto berikutnya',
     },
     hero: {
-      intro: 'Saya lulusan Teknik Kimia Universitas Lampung. Saat kerja praktik di PG SGN Cinta Manis, saya menguji kadar air gula dan mengevaluasi proses pengeringan. Penelitian tugas akhir saya berfokus pada formulasi sabun dan kinetika saponifikasi.',
+      intro: 'Saya lulusan S1 Teknik Kimia Universitas Lampung. Memiliki pengalaman dalam penelitian formulasi dan kinetika reaksi saponifikasi, pengujian kualitas produk, serta kerja praktik di industri gula. Memiliki pemahaman mengenai optimisasi proses melalui pengumpulan data secara langsung di lapangan, observasi kondisi operasi, serta studi literatur untuk mengidentifikasi peluang peningkatan kinerja peralatan. Memahami dasar proses produksi, analisis laboratorium, pengolahan data eksperimen, dan evaluasi kualitas produk. Memiliki pengalaman organisasi dalam koordinasi tim, pengelolaan kegiatan, administrasi, dan komunikasi.',
       location: 'Bandar Lampung, Indonesia',
       portrait: 'Refia Sapitri mengenakan blazer hitam',
       university: 'Universitas Lampung', degree: 'S1 Teknik Kimia · 2026', gpa: 'IPK 3,18 / 4,00',
@@ -53,8 +54,11 @@ export const content = {
     },
     about: {
       title: 'Latar belakang dan minat',
-      description: 'Saya tertarik pada proses produksi, R&D, dan pengendalian mutu. Dua pengalaman yang membentuk minat itu adalah kerja praktik di pabrik gula dan penelitian tugas akhir tentang saponifikasi.',
-      body: 'Di pabrik, saya belajar menghubungkan data kadar air dengan kondisi operasi. Di laboratorium, saya membandingkan formula sabun dan menggunakan hasil pengujian untuk mengevaluasi mutu produk.',
+      description: 'Saya memiliki ketertarikan mengembangkan kompetensi di bidang proses produksi, optimisasi proses, R&D, Quality Control/Quality Assurance, laboratorium, K3, dan lingkungan serta pengendalian mutu. Ketertarikan tersebut terbentuk melalui pengalaman kerja praktik serta penelitian mengenai formulasi dan kinetika reaksi saponifikasi dalam pembuatan sabun.',
+      paragraphs: [
+        'Selama kerja praktik di SGN PG Cinta Manis, saya mempelajari peluang optimisasi pada peralatan Sugar Dryer dan Cooler melalui pengambilan data secara langsung di lapangan, analisis laboratorium, serta studi literatur dari buku dan jurnal ilmiah. Pengalaman ini memberikan pemahaman mengenai pentingnya menghubungkan data hasil pengamatan dan analisis dengan kondisi proses produksi.',
+        'Dalam penelitian, saya mengembangkan formulasi sabun dan mempelajari kinetika reaksi saponifikasi. Saya juga mengevaluasi kesesuaian kualitas produk sabun terhadap persyaratan SNI berdasarkan hasil pengujian dengan mengacu pada standar Badan Standardisasi Nasional (BSN), serta melakukan pengolahan dan analisis data hasil penelitian.',
+      ],
       education: 'Pendidikan', period: '2020–2026', studentWork: 'Kegiatan kampus',
       campus: 'Berkontribusi pada proyek PKM tentang biogas dari limbah tahu, pewarna alami untuk ecoprint, dan gagasan pengolahan air limbah tambak udang vaname.',
       languages: 'Bahasa Indonesia aktif, bahasa Inggris baik, Mandarin dasar.',
@@ -63,24 +67,25 @@ export const content = {
       title: 'Pengalaman dan riset',
       items: [
         {
-          type: 'Kerja praktik', date: 'Jul–Agu 2023', title: 'Evaluasi Sugar Dryer & Cooler',
+          type: 'Kerja praktik', date: 'Jul–Agu 2023', title: 'Evaluasi Potensi Optimisasi Sugar Dryer & Cooler',
           organization: 'PG SGN Cinta Manis · Ogan Ilir, Sumatra Selatan',
-          summary: 'Menguji kadar air sampel gula dan mengamati operasi unit pengering dan pendingin. Menelaah peluang peningkatan kapasitas dengan peralatan utama yang ada.',
-          tags: ['Observasi proses', 'Analisis kadar air', 'Evaluasi peralatan'],
+          summary: 'Melakukan pengambilan data secara langsung di lapangan dan analisis laboratorium terhadap kadar air sampel gula. Mengkaji peluang optimisasi kinerja dan peningkatan kapasitas unit Sugar Dryer & Cooler melalui evaluasi kondisi proses serta studi literatur dari buku dan jurnal ilmiah.',
+          tags: ['Observasi dan Pengumpulan Data Lapangan', 'Analisis Laboratorium', 'Evaluasi dan Optimisasi Proses'],
           images: [
             { ...photos.dryer, alt: 'Area peralatan di pabrik gula Cinta Manis' },
             { ...photos.lab, alt: 'Ruang pengujian di lokasi kerja praktik' },
+            { ...photos.gm, alt: 'Foto bersama GM dan tim saat kerja praktik di PG Cinta Manis' },
           ],
         },
         {
-          type: 'Penelitian tugas akhir', date: '2022–2024', title: 'Formulasi sabun & kinetika saponifikasi',
+          type: 'Penelitian', date: '2022–2024', title: 'Formulasi sabun & kinetika saponifikasi',
           organization: 'Universitas Lampung · Bandar Lampung',
           summary: 'Membandingkan komposisi formula, menilai parameter mutu yang diuji terhadap SNI, dan menganalisis kinetika reaksi dari data eksperimen.',
           tags: ['Formulasi produk', 'Pengujian mutu', 'Analisis kinetika'],
           images: [
             { ...photos.experiment, alt: 'Pengukuran suhu selama eksperimen formulasi sabun' },
             { ...photos.weighing, alt: 'Penimbangan bahan pada eksperimen formulasi sabun' },
-            { ...photos.soap, alt: 'Sampel sabun yang disiapkan dalam cetakan' },
+            { ...photos.standard, alt: 'Acuan mutu sabun mandi padat — sampul standar SNI 3532:2021 dari BSN' },
           ],
         },
       ],
@@ -88,7 +93,7 @@ export const content = {
         type: 'Publikasi · 2025', title: 'Edukasi dan praktik pembuatan Eco Carbol',
         description: 'Menjadi salah satu penulis artikel pengabdian tentang pelatihan pembuatan pembersih berbasis eco enzyme di sekolah.',
         detail: 'Jurnal Pengabdian Kepada Masyarakat Sakai Sambayan · 9(3), 209–213',
-        image: { ...photos.outreach, alt: 'Foto bersama peserta dan tim kegiatan edukasi Eco Carbol' },
+        image: { ...photos.outreach, alt: 'Peserta dan tim kegiatan edukasi Eco Carbol bersama produk hasil praktik di sekolah' },
         revisionLabel: 'Naskah diajukan · dalam revisi',
         revision: 'The Effect of Eco enzyme Addition on the Reaction Rate in the Saponification Process',
         revisionDetail: 'Jurnal Bahan Alam Terbarukan · 2026',
@@ -101,7 +106,7 @@ export const content = {
         ['factory', 'Evaluasi operasi', 'Observasi kondisi operasi, penelusuran potensi hambatan produksi, dan kajian peluang peningkatan kapasitas.'],
         ['flask', 'Formulasi & pengujian', 'Formulasi sabun, analisis kadar air, serta evaluasi parameter mutu produk terhadap SNI.'],
         ['chart', 'Analisis data & pelaporan', 'Pengolahan data eksperimen dan perhitungan teknis dengan Excel serta penyusunan laporan.'],
-        ['shield', 'K3 & lingkungan', 'Dasar K3 industri, prinsip GMP, dan kajian akademik pengolahan air limbah.'],
+        ['shield', 'K3 & lingkungan', 'Pemahaman dasar K3 industri dan kajian akademik pengolahan air limbah.'],
       ],
       teamwork: 'Pengalaman organisasi',
       roles: [
@@ -141,7 +146,7 @@ export const content = {
       back: 'Back to top', prev: 'Previous photo', next: 'Next photo',
     },
     hero: {
-      intro: 'I studied Chemical Engineering at the University of Lampung. During my placement at PG SGN Cinta Manis, I tested sugar moisture content and evaluated the drying process. My undergraduate research focused on soap formulation and saponification kinetics.',
+      intro: 'I hold a bachelor’s degree in Chemical Engineering from the University of Lampung. My experience includes research on soap formulation and saponification kinetics, product quality testing, and an industry placement at a sugar mill. I have an understanding of process optimization through on-site data collection, observation of operating conditions, and literature reviews to identify opportunities to improve equipment performance. My knowledge covers production fundamentals, laboratory analysis, experimental data processing, and product quality evaluation. My student organization experience includes team coordination, event management, administration, and communication.',
       location: 'Bandar Lampung, Indonesia',
       portrait: 'Refia Sapitri wearing a black blazer',
       university: 'University of Lampung', degree: 'B.Eng. in Chemical Engineering · 2026', gpa: 'GPA 3.18 / 4.00',
@@ -153,8 +158,11 @@ export const content = {
     },
     about: {
       title: 'Background and interests',
-      description: 'I’m interested in production processes, R&D, and quality control. My placement at a sugar mill and my undergraduate research on saponification helped shape those interests.',
-      body: 'At the mill, I learned to relate moisture data to operating conditions. In the lab, I compared soap formulations and used test results to evaluate product quality.',
+      description: 'I’m interested in developing my skills in production processes, process optimization, R&D, Quality Control/Quality Assurance, laboratory work, occupational safety, and environmental operations. These interests grew from my industry placement and research on soap formulation and saponification kinetics.',
+      paragraphs: [
+        'During my placement at SGN PG Cinta Manis, I studied optimization opportunities for the Sugar Dryer and Cooler through on-site data collection, laboratory analysis, and literature reviews of books and scientific journals. This experience helped me understand the importance of relating observational and analytical data to production conditions.',
+        'In my research, I developed soap formulations and studied saponification kinetics. I also evaluated product quality against Indonesian National Standards (SNI) using test results and referring to standards issued by the National Standardization Agency of Indonesia (BSN), and processed and analyzed the research data.',
+      ],
       education: 'Education', period: '2020–2026', studentWork: 'Student projects',
       campus: 'I contributed to student projects on biogas from tofu wastewater, natural dyes for ecoprint, and a wastewater treatment proposal for whiteleg shrimp farms.',
       languages: 'Indonesian fluent, English proficient, basic Mandarin.',
@@ -163,13 +171,14 @@ export const content = {
       title: 'Experience and research',
       items: [
         {
-          type: 'Industry placement', date: 'Jul–Aug 2023', title: 'Sugar Dryer & Cooler evaluation',
+          type: 'Industry placement', date: 'Jul–Aug 2023', title: 'Evaluation of Sugar Dryer & Cooler Optimization Potential',
           organization: 'PG SGN Cinta Manis · Ogan Ilir, South Sumatra',
-          summary: 'Tested the moisture content of sugar samples and observed dryer and cooler operations. Reviewed ways to increase capacity using the main equipment already in place.',
-          tags: ['Process observation', 'Moisture analysis', 'Equipment evaluation'],
+          summary: 'Collected data directly on site and conducted laboratory analysis of sugar sample moisture content. Reviewed opportunities to optimize performance and increase Sugar Dryer & Cooler capacity by evaluating process conditions and reviewing books and scientific journals.',
+          tags: ['Field Observation and Data Collection', 'Laboratory Analysis', 'Process Evaluation and Optimization'],
           images: [
             { ...photos.dryer, alt: 'Equipment area at the Cinta Manis sugar mill' },
             { ...photos.lab, alt: 'Testing room at the industry placement site' },
+            { ...photos.gm, alt: 'Group photo with the General Manager and team during the placement at PG Cinta Manis' },
           ],
         },
         {
@@ -180,7 +189,7 @@ export const content = {
           images: [
             { ...photos.experiment, alt: 'Temperature measurement during a soap formulation experiment' },
             { ...photos.weighing, alt: 'Weighing materials during a soap formulation experiment' },
-            { ...photos.soap, alt: 'Soap samples prepared in molds' },
+            { ...photos.standard, alt: 'Solid bath soap quality reference — cover of the BSN standard SNI 3532:2021' },
           ],
         },
       ],
@@ -188,7 +197,7 @@ export const content = {
         type: 'Publication · 2025', title: 'Eco Carbol education and hands-on training',
         description: 'Co-authored a community outreach article about training students to make an eco-enzyme-based cleaning product.',
         detail: 'Jurnal Pengabdian Kepada Masyarakat Sakai Sambayan · 9(3), 209–213',
-        image: { ...photos.outreach, alt: 'Participants and the outreach team at the Eco Carbol workshop' },
+        image: { ...photos.outreach, alt: 'Participants and the Eco Carbol outreach team with the cleaning products made during the school workshop' },
         revisionLabel: 'Manuscript submitted · in revision',
         revision: 'The Effect of Eco enzyme Addition on the Reaction Rate in the Saponification Process',
         revisionDetail: 'Jurnal Bahan Alam Terbarukan · 2026',
@@ -201,7 +210,7 @@ export const content = {
         ['factory', 'Operations evaluation', 'Observation of operating conditions, identification of potential bottlenecks, and capacity improvement reviews.'],
         ['flask', 'Formulation & product testing', 'Soap formulation, moisture analysis, and evaluation of product quality parameters against SNI.'],
         ['chart', 'Data analysis & reporting', 'Experimental data processing, technical calculations in Excel, and technical report writing.'],
-        ['shield', 'Safety & environment', 'Foundations of workplace safety, GMP principles, and academic work on wastewater treatment.'],
+        ['shield', 'Safety & environment', 'Foundations of workplace safety and academic work on wastewater treatment.'],
       ],
       teamwork: 'Student organization experience',
       roles: [

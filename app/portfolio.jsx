@@ -78,7 +78,7 @@ function About({ about, hero }) {
       <div>
         <SectionHeading id="about-title" title={about.title} />
         <p className="about-lead">{about.description}</p>
-        <p className="body-copy">{about.body}</p>
+        {about.paragraphs.map((paragraph) => <p className="body-copy" key={paragraph}>{paragraph}</p>)}
       </div>
       <div className="education-card">
         <div className="education-header">
