@@ -218,15 +218,22 @@ ul { margin: 0; padding: 0; list-style: none; }
 .footer-inner small { color: var(--muted); font-size: .78rem; }
 .site-footer .brand-mark { width: 35px; height: 35px; border-radius: 9px; }
 
-.media-dialog { width: min(860px, calc(100% - 26px)); max-height: calc(100% - 26px); max-height: calc(100dvh - 26px); margin: auto; padding: 0; border: 1px solid var(--line); border-radius: 17px; background: var(--surface); color: var(--text); box-shadow: 0 16px 75px #06100acc; }
+.media-dialog { width: min(860px, calc(100% - 26px)); max-height: calc(100% - 26px); max-height: calc(100dvh - 26px); margin: auto; padding: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 17px; background: var(--surface); color: var(--text); box-shadow: 0 16px 75px #06100acc; }
 .media-dialog::backdrop { background: #091911be; }
-.dialog-content { padding: 16px; }
-.dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+.dialog-content { display: flex; flex-direction: column; max-height: calc(100vh - 28px); max-height: calc(100dvh - 28px); padding: 16px; }
+.dialog-heading { flex: 0 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
 .dialog-heading h2 { font-size: clamp(1rem, 3vw, 1.38rem); letter-spacing: -.03em; line-height: 1.35; }
+.dialog-heading .icon-button { flex-shrink: 0; }
+.dialog-body { min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-gutter: stable; }
+.document-link { margin-bottom: 8px; }
+.document-pages { display: grid; gap: 18px; }
+.document-page { background: var(--tinted); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.document-page figcaption { padding: 9px 12px; }
+.document-page img { width: 100%; height: auto; background: white; }
 .dialog-image { display: grid; place-items: center; border-radius: 9px; background: var(--tinted); }
 .dialog-image img { max-height: min(70vh, 700px); max-height: min(70dvh, 700px); object-fit: contain; }
 .media-dialog figcaption { padding-top: 8px; color: var(--muted); font-size: .84rem; line-height: 1.5; }
-.dialog-pagination { display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 12px; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.dialog-pagination { flex: 0 0 auto; display: flex; justify-content: center; align-items: center; gap: 12px; margin-top: 12px; color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
 
 @media (max-width: 1100px) {
   .shell { width: calc(100% - 64px); }

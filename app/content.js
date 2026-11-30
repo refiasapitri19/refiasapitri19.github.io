@@ -10,7 +10,15 @@ const photos = {
   gm: { file: 'internship-with-gm.webp', width: 1080, height: 810 },
   experiment: { file: 'soap-experiment.webp', width: 900, height: 1200 },
   weighing: { file: 'formulation-weighing.webp', width: 750, height: 1000 },
-  standard: { file: 'sni-3532-2021.webp', width: 1072, height: 1516 },
+  standard: {
+    file: 'sni-3532-2021.webp', width: 1072, height: 1516,
+    pdf: 'SNI_3532_2021.pdf',
+    pages: Array.from({ length: 18 }, (_, index) => ({
+      file: `sni-3532-2021/page-${String(index + 1).padStart(2, '0')}.webp`,
+      width: 1191,
+      height: 1684,
+    })),
+  },
   outreach: { file: 'eco-carbol-workshop.webp', width: 1600, height: 902 },
 };
 
@@ -40,6 +48,7 @@ export const content = {
       viewWork: 'Lihat pengalaman', download: 'Unduh CV', portfolio: 'Portofolio Teknik Kimia',
       viewPhotos: 'Lihat dokumentasi', viewCredential: 'Lihat sertifikat', readPaper: 'Baca publikasi',
       back: 'Kembali ke atas', prev: 'Foto sebelumnya', next: 'Foto berikutnya',
+      page: 'Halaman', openPDF: 'Buka PDF',
     },
     hero: {
       intro: 'Saya lulusan S1 Teknik Kimia Universitas Lampung. Memiliki pengalaman dalam penelitian formulasi dan kinetika reaksi saponifikasi, pengujian kualitas produk, serta kerja praktik di industri gula. Memiliki pemahaman mengenai optimisasi proses melalui pengumpulan data secara langsung di lapangan, observasi kondisi operasi, serta studi literatur untuk mengidentifikasi peluang peningkatan kinerja peralatan. Memahami dasar proses produksi, analisis laboratorium, pengolahan data eksperimen, dan evaluasi kualitas produk. Memiliki pengalaman organisasi dalam koordinasi tim, pengelolaan kegiatan, administrasi, dan komunikasi.',
@@ -85,7 +94,7 @@ export const content = {
           images: [
             { ...photos.experiment, alt: 'Pengukuran suhu selama eksperimen formulasi sabun' },
             { ...photos.weighing, alt: 'Penimbangan bahan pada eksperimen formulasi sabun' },
-            { ...photos.standard, alt: 'Acuan mutu sabun mandi padat — sampul standar SNI 3532:2021 dari BSN' },
+            { ...photos.standard, alt: 'Acuan mutu sabun mandi padat — SNI 3532:2021 dari BSN' },
           ],
         },
       ],
@@ -144,6 +153,7 @@ export const content = {
       viewWork: 'Explore my experience', download: 'Download CV', portfolio: 'Chemical Engineering Portfolio',
       viewPhotos: 'View photos', viewCredential: 'View certificate', readPaper: 'Read the publication',
       back: 'Back to top', prev: 'Previous photo', next: 'Next photo',
+      page: 'Page', openPDF: 'Open PDF',
     },
     hero: {
       intro: 'I hold a bachelor’s degree in Chemical Engineering from the University of Lampung. My experience includes research on soap formulation and saponification kinetics, product quality testing, and an industry placement at a sugar mill. I have an understanding of process optimization through on-site data collection, observation of operating conditions, and literature reviews to identify opportunities to improve equipment performance. My knowledge covers production fundamentals, laboratory analysis, experimental data processing, and product quality evaluation. My student organization experience includes team coordination, event management, administration, and communication.',
@@ -189,7 +199,7 @@ export const content = {
           images: [
             { ...photos.experiment, alt: 'Temperature measurement during a soap formulation experiment' },
             { ...photos.weighing, alt: 'Weighing materials during a soap formulation experiment' },
-            { ...photos.standard, alt: 'Solid bath soap quality reference — cover of the BSN standard SNI 3532:2021' },
+            { ...photos.standard, alt: 'Solid bath soap quality reference — BSN standard SNI 3532:2021' },
           ],
         },
       ],
