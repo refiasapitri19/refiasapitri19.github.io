@@ -23,6 +23,10 @@ const photos = {
 };
 
 const certificates = [
+  { file: 'certificate-fssc.webp', width: 1450, height: 1024 },
+  { file: 'certificate-iso.webp', width: 1450, height: 1024 },
+  { file: 'certificate-haccp.webp', width: 1450, height: 1024 },
+  { file: 'certificate-gmp.webp', width: 1450, height: 1024 },
   { file: 'certificate-k3.webp', width: 1450, height: 1025 },
   { file: 'certificate-hysys.webp', width: 1450, height: 1024 },
   { file: 'certificate-english.webp', width: 1025, height: 1450 },
@@ -127,6 +131,10 @@ export const content = {
     credentials: {
       title: 'Pelatihan & sertifikat',
       items: [
+        ['FSSC 22000 versi 7.0', 'Makin Ahli', '2026'],
+        ['ISO 22000:2018', 'Makin Ahli', '2026'],
+        ['HACCP (Hazard Analysis and Critical Control Point)', 'Makin Ahli', '2026'],
+        ['GMP (Good Manufacturing Practices)', 'Makin Ahli', '2026'],
         ['Diklat Ahli K3 Umum', 'Miners Education · Batch 62', '2026'],
         ['Process Optimization with Aspen HYSYS', 'Kelas Engineer · Mini Bootcamp', '2025'],
         ['Fluentz English Test', 'Fluentz · Sertifikat hasil tes', '2026'],
@@ -232,6 +240,10 @@ export const content = {
     credentials: {
       title: 'Training & certificates',
       items: [
+        ['FSSC 22000 Version 7.0', 'Makin Ahli', '2026'],
+        ['ISO 22000:2018', 'Makin Ahli', '2026'],
+        ['HACCP (Hazard Analysis and Critical Control Point)', 'Makin Ahli', '2026'],
+        ['GMP (Good Manufacturing Practices)', 'Makin Ahli', '2026'],
         ['General Occupational Safety Training', 'Miners Education · Batch 62', '2026'],
         ['Process Optimization with Aspen HYSYS', 'Kelas Engineer · Mini Bootcamp', '2025'],
         ['Fluentz English Test', 'Fluentz · Test certificate', '2026'],
